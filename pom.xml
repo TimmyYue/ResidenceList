@@ -18,7 +18,7 @@
         <deps.xseries.version>14.0.0</deps.xseries.version>
         <deps.easysql.version>0.4.7</deps.easysql.version>
     </properties>
-    <groupId>com.artformgames</groupId>
+    <groupId>com.eashweaver</groupId>
     <artifactId>residencelist-parent</artifactId>
     <version>1.4.0</version>
     <packaging>pom</packaging>
@@ -31,7 +31,7 @@
     <description>
         List existing residence in server in a gui, and allow players to manage, teleport, and comment.
     </description>
-    <url>https://github.com/ArtformGames/ResidenceList</url>
+    <url>https://github.com/EashweaverGames/ResidenceList</url>
 
     <developers>
         <developer>
@@ -47,8 +47,8 @@
     </developers>
 
     <organization>
-        <name>Artform Games</name>
-        <url>https://github.com/ArtformGames</url>
+        <name>Eashweaver Games</name>
+        <url>https://github.com/EashweaverGames</url>
     </organization>
 
     <licenses>
@@ -60,20 +60,20 @@
 
     <ciManagement>
         <system>GitHub Actions</system>
-        <url>https://github.com/ArtformGames/ResidenceList/actions/workflows/maven.yml</url>
+        <url>https://github.com/EashweaverGames/ResidenceList/actions/workflows/maven.yml</url>
     </ciManagement>
 
     <distributionManagement>
-        <downloadUrl>https://github.com/ArtformGames/ResidenceList/releases</downloadUrl>
+        <downloadUrl>https://github.com/EashweaverGames/ResidenceList/releases</downloadUrl>
         <repository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/ArtformGames/ResidenceList</url>
+            <url>https://maven.pkg.github.com/eashweavergames/ResidenceList</url>
         </repository>
         <snapshotRepository>
             <id>github</id>
             <name>GitHub Packages</name>
-            <url>https://maven.pkg.github.com/ArtformGames/ResidenceList</url>
+            <url>https://maven.pkg.github.com/eashweavergames/ResidenceList</url>
         </snapshotRepository>
     </distributionManagement>
 

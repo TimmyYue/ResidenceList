@@ -1,4 +1,4 @@
-main: com.artformgames.plugin.residencelist.Main
+main: com.eashweaver.plugin.residencelist.Main
 name: ${project.name}
 
 version: ${project.version}

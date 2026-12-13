@@ -4,7 +4,7 @@ about: Ask for new features.
 title: 'feat: '
 labels: enhancement 
 assignees: ''
-projects: ["ArtformGames/3"]
+projects: ["EashweaverGames/3"]
 ---
 
 ### **Description**

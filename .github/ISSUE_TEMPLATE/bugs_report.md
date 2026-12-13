@@ -4,7 +4,7 @@ about: Describe the problem and submit it to help us review and fix it.
 title: 'fix: '
 labels: bug
 assignees: ''
-projects: ["ArtformGames/3"]
+projects: ["EashweaverGames/3"]
 ---
 
 ### **Description**

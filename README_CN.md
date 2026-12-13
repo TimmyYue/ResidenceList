@@ -7,9 +7,9 @@
 
 README LANGUAGES [ [English](README.md) | [**中文**](README_CN.md)  ]
 
-![CodeSize](https://img.shields.io/github/languages/code-size/ArtformGames/ResidenceList)
-[![Download](https://img.shields.io/github/downloads/ArtformGames/ResidenceList/total)](https://github.com/ArtformGames/ResidenceList/releases)
-[![Java CI with Maven](https://github.com/ArtformGames/ResidenceList/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/ArtformGames/ResidenceList/actions/workflows/maven.yml)
+![CodeSize](https://img.shields.io/github/languages/code-size/EashweaverGames/ResidenceList)
+[![Download](https://img.shields.io/github/downloads/EashweaverGames/ResidenceList/total)](https://github.com/EashweaverGames/ResidenceList/releases)
+[![Java CI with Maven](https://github.com/EashweaverGames/ResidenceList/actions/workflows/maven.yml/badge.svg?branch=master)](https://github.com/EashweaverGames/ResidenceList/actions/workflows/maven.yml)
 ![Support](https://img.shields.io/badge/Minecraft-Java%201.16--Latest-green)
 
 # **ResidenceList** (领地列表)
@@ -41,7 +41,7 @@ README LANGUAGES [ [English](README.md) | [**中文**](README_CN.md)  ]
 - **[必须]** 领地数据基于 [Residence](https://www.zrips.net/residence/) 。
 - **[推荐]** 变量部分基于 [PlaceholderAPI](https://www.spigotmc.org/resources/6245/)  实现，安装后可正常使用PAPI变量。
 
-详细依赖列表可见  [Dependencies](https://github.com/ArtformGames/ResidenceList/network/dependencies) 。
+详细依赖列表可见  [Dependencies](https://github.com/EashweaverGames/ResidenceList/network/dependencies) 。
 
 ## 指令
 
@@ -99,11 +99,11 @@ README LANGUAGES [ [English](README.md) | [**中文**](README_CN.md)  ]
 
 ### 插件配置文件 (`config.yml`)
 
-将在服务器首次启动时生成。您可以 [在这里](https://github.com/ArtformGames/ResidenceList-Translations) 找到该配置文件的中文译本。
+将在服务器首次启动时生成。您可以 [在这里](https://github.com/EashweaverGames/ResidenceList-Translations) 找到该配置文件的中文译本。
 
 ### 消息配置文件 (`messages.yml`)
 
-将在服务器首次启动时生成。您可以 [在这里](https://github.com/ArtformGames/ResidenceList-Translations) 找到该配置文件的中文译本。
+将在服务器首次启动时生成。您可以 [在这里](https://github.com/EashweaverGames/ResidenceList-Translations) 找到该配置文件的中文译本。
 
 ## 权限
 
@@ -144,10 +144,10 @@ README LANGUAGES [ [English](README.md) | [**中文**](README_CN.md)  ]
 
 ## 支持与致谢
 
-该项目由 [Artfrom Games](https://github.com/ArtformGames/) 提供技术支持。
+该项目由 [Eashweaver Games](https://github.com/EashweaverGames/) 提供技术支持。
 
-<img src="https://raw.githubusercontent.com/ArtformGames/.github/master/logo/logo_full.png" width="30%"  height="30%" alt="ArtformGames Logo">
+<img src="https://raw.githubusercontent.com/EashweaverGames/.github/master/logo/logo_full.svg" width="30%"  height="30%" alt="EashweaverGames Logo">
 
 十分感谢 JetBrains 为本项目开发提供IDE及其对开源项目的大力支持。
 
-[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/ArtformGames/ResidenceList)
+[![](https://resources.jetbrains.com/storage/products/company/brand/logos/jb_beam.svg)](https://www.jetbrains.com/?from=https://github.com/EashweaverGames/ResidenceList)
