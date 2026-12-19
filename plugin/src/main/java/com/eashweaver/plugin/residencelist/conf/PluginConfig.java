@@ -97,7 +97,7 @@ public interface PluginConfig extends Configuration {
         ConfiguredList<Material> BLOCKED_ICON_TYPES = ConfiguredList.builderOf(Material.class).fromString()
                 .parse(s -> Objects.requireNonNull(XMaterial.matchXMaterial(s).orElseThrow().parseMaterial()))
                 .serialize(d -> XMaterial.matchXMaterial(d).name())
-                .defaults(Material.CHEST, Material.CHAIN, Material.REDSTONE).build();
+                .defaults(Material.CHEST, Material.IRON_CHAIN, Material.REDSTONE).build();
 
     }
 
